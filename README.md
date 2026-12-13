@@ -100,7 +100,7 @@ A showcase of Fall 2026 student work, starting with a selection of distinctive a
 | [Viterbi T-Shirt Complaint Assistant](https://github.com/usc-agentic/ee599-designing-and-building-autonomous-ee599-agentic-applic-guagua174) | Yanzhe Li | [Watch](https://youtu.be/NVnkixQ7QOA) | Checks fictional shirt orders, clarifies missing or incorrect items, and saves the exact complaint only after the customer approves. |
 | [What Does a Benchmark Actually Test?](https://github.com/usc-agentic/ee599-designing-and-building-autonomous-ee599-agentic-applic-mrshinigamida) | Rama Bhogasamudram | [Watch](https://youtu.be/Cxu5RSwuZho) | Project presentation; the linked repository currently contains the assignment instructions and video link. Implementation details are not yet available there. |
 | [Project repository (details pending)](https://github.com/usc-agentic/ee599-designing-and-building-autonomous-ee599-agentic-applic-eric0312) | @eric0312 | — | Project title, description, and presentation link were not available in the repository when this list was compiled. |
-
+| [Research Brief Agent](https://github.com/usc-agentic/ee599-designing-and-building-autonomous-ee599-agentic-applic-renzhil) | Renzhi Li | [Watch](https://youtu.be/T2Ir5kFQO1w) | Creates specialist AI workers to investigate brain-signal models, run bounded ML experiments, and propose changes for review. |
 ## Source and updates
 
 This repository contains the published lecture PDFs and this README. Editable PowerPoint files, lecture authoring scripts, assignment solutions, and instructor notes are maintained privately. Student starter code is available through the assignment links above.
